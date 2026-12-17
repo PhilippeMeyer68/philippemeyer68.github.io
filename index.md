@@ -64,7 +64,7 @@ title: "Home"
   <strong>An agentic retrobiosynthesis framework with learned frontier selection, </strong>
   <span class="author-self">Meyer, P.</span>, Gricourt, G., Duigou, T., Hérisson J., Faulon, J.-L.,
   <em>NeurIPS 2026 Workshop on ML4Molecules: Agentic Systems for Molecular Sciences</em>, 2026. 
-    <a href="https://openreview.net/forum?id=CFPJzYbBPO" target="_blank" rel="noopener">Link</a>, <a href="https://github.com/brsynth/morganbiopilot/releases/tag/ws2026-accepted" target="_blank" rel="noopener">Code</a>
+    <a href="https://openreview.net/forum?id=CFPJzYbBPO" target="_blank" rel="noopener">Link</a>, <a href="https://moleculediscovery.github.io/workshop2026/assets/posters/83_an_agentic_Philippe_Meyer.pdf" target="_blank" rel="noopener">Poster</a>, <a href="https://github.com/brsynth/morganbiopilot/releases/tag/ws2026-accepted" target="_blank" rel="noopener">Code</a>
 </li>
 
 <li>
