@@ -71,7 +71,7 @@ title: "Home"
   <strong>A quantitative visual taxonomy of worldwide writing systems, </strong>
   <span class="author-self">Meyer, P.</span>, Roman, C.,
   <em>Proceedings of the 40th Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026.
-      <a href="https://openreview.net/forum?id=VLPMAYjWxj" target="_blank" rel="noopener">Link</a>, <a href="https://github.com/PhilippeMeyer68/glyph-worldwide" target="_blank" rel="noopener">Code</a>
+      <a href="https://openreview.net/forum?id=VLPMAYjWxj" target="_blank" rel="noopener">Link</a>, <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/152125.png?t=1797520550.6673272" target="_blank" rel="noopener">Poster</a>, <a href="https://github.com/PhilippeMeyer68/glyph-worldwide" target="_blank" rel="noopener">Code</a>
 </li>
 <li>
   <strong>End-to-end mapping of membrane transport from chemical structure to microorganisms, </strong>
